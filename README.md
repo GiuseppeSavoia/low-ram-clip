@@ -50,6 +50,10 @@ To start it at login: System Settings → General → Login Items → add `MiniC
 - Text over 10 KB is not stored.
 - The build script targets `arm64`; change `-target` in `build.sh` for Intel Macs.
 
+## See also
+
+- [Low RAM Monitor](https://github.com/GiuseppeSavoia/low-ram-monitor) · [Low RAM Awake](https://github.com/GiuseppeSavoia/low-ram-awake) · [Low RAM Note](https://github.com/GiuseppeSavoia/low-ram-note) · [Low RAM X](https://github.com/GiuseppeSavoia/low-ram-x)
+
 ## License
 
 MIT
