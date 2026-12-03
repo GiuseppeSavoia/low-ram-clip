@@ -26,6 +26,12 @@ Most clipboard managers keep every copied image decoded in memory and pull in he
 - **Thumbnails on demand.** 32 px previews are generated with `CGImageSourceCreateThumbnailAtIndex` (no full decode) when the menu opens, and released when it closes.
 - **Cheap polling.** It checks `NSPasteboard.changeCount` every 0.5 s, which is just an integer comparison.
 
+## Download
+
+Prefer not to build it? Download `MiniClip.zip` from the [latest release](https://github.com/GiuseppeSavoia/low-ram-clip/releases/latest), unzip it and move `MiniClip.app` to Applications.
+
+The app is not notarized by Apple, so the first time macOS blocks it: open **System Settings → Privacy & Security**, scroll down and click **Open Anyway**. Building from source (below) avoids this.
+
 ## Install
 
 Requires macOS 13+ on Apple Silicon and the Xcode Command Line Tools (`xcode-select --install`).
